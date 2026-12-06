@@ -25,12 +25,11 @@
   "mixins": [
     "no_more_purple.mixins.json"
   ],
-  "accessWidener": "no_more_purple.classtweaker",
 
   "depends": {
-    "fabricloader": ">=0.18.2",
-    "fabric": "*",
-    "minecraft": ["1.21.11"],
-    "java": ">=21"
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "minecraft": "~26.3",
+    "java": ">=25"
   }
 }
